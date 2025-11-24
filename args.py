@@ -4,7 +4,7 @@ import argparse
 
 def argument_parser():
     parser = argparse.ArgumentParser(description='Train a knife detection model.')
-    parser.add_argument('--model_mode', type=str, default='tf_efficientnet_b0', help='Load a model from timm')
+    parser.add_argument('--model_mode', type=str, default='densenet121', help='Load a model from timm')
     parser.add_argument('--dataset_location', type=str, required=True, help='Path to the dataset')
     parser.add_argument('--train_datacsv', type=str, default='dataset/train.csv', help='Load training data from csv file')
     parser.add_argument('--val_datacsv', type=str, default='dataset/validation.csv', help='Load validation data from csv file')
